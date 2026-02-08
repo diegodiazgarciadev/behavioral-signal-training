@@ -29,6 +29,9 @@ The conceptual framework is described in detail in the working paper:
 
 ➡️ **[BST Working Paper (PDF)](./BST_Working_Paper.pdf)**
 
+➡️ **[BST Academic Format Paper (PDF)](./BST_Paper_Academic.pdf)**
+
+
 The document formalizes:
 - the core hypothesis
 - the training setup
